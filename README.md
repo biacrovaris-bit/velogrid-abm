@@ -304,7 +304,7 @@ Mean of the last 3 ticks, LLM mean ± SD over 3 runs:
 Findings:
 * **Surge exploitation and herding (scenario 1).** In 3 of 6 runs the agent learned a boom-bust strategy: tiny
   fleets, a flood of riders attracted by last month's good service (word-of-mouth herding), loads of 4-23, waits
-  of 44-59 min, surge prices, then a mass exodus. Its profit edge over the rule-based operator came largely from
+  of 26-60 min at the worst hub (the model caps waits at 60 min), surge prices, then a mass exodus. Its profit edge over the rule-based operator came largely from
   consumers: radial consumer surplus fell from 109 k€ to about zero on average, with a huge spread.
 * **Goodhart's law.** The equity guardrail did not stop it: the ratio is relative, so it stays acceptable when the
   centre and the periphery are both starved (one radial run: coverage 18 %, equity 0.73).
