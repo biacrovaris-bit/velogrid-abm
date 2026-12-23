@@ -20,8 +20,8 @@ Every tick it:
 
 Second guardrail (service level, added after the first multi-run experiment): the
 equity ratio is RELATIVE, so a plan that starves centre AND periphery passes it
-(Goodhart's law: in 3/5 runs the agent learned to run tiny fleets, flood hubs with
-riders and earn surge revenue, with 44-59 min waits). The Managing Partner now also
+(Goodhart's law: in 3 of 6 runs the agent learned to run tiny fleets, flood hubs with
+riders and earn surge revenue, with waits of 26-60 min at the worst hub). The Managing Partner now also
 projects next month's load per hub (what-if, 1 month) and adds vehicles wherever the
 load would exceed ``max_load`` subscribers per vehicle capacity (1.5 = about 6 min
 of waiting). This protects consumers (SDG 11.2: safe, affordable, accessible transport).
